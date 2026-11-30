@@ -1,0 +1,29 @@
+Number of rows: 3
+Enter each row as symbols separated by spaces (0 clean, 1 dirty, X obstacle):
+Row 1: 1 0 X
+Row 2: 0 X 1
+Row 3: 1 0 1
+Starting cell (row col, from 0): 0 0
+
+Initial room (V = vacuum):
+  V 0 X
+  0 X 1
+  1 0 1
+
+At (0, 0): dirty -> CLEAN
+Move DOWN to (1, 0)
+Move DOWN to (2, 0)
+At (2, 0): dirty -> CLEAN
+Move RIGHT to (2, 1)
+At (2, 1): obstacle UP at (1, 1), skipping
+Move RIGHT to (2, 2)
+At (2, 2): dirty -> CLEAN
+Move UP to (1, 2)
+At (1, 2): dirty -> CLEAN
+
+Final room (vacuum stopped at (1, 2)):
+  0 0 X
+  0 X V
+  0 0 0
+
+Cells cleaned: 4. All reachable dirty cells are clean.

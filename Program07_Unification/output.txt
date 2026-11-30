@@ -1,0 +1,10 @@
+Enter the first expression : Eats(x, Apple)
+Enter the second expression: Eats(Riya, y)
+
+  Substitute x -> Riya
+  Substitute y -> Apple
+
+Unification successful!
+Substitution        : {'x': 'Riya', 'y': 'Apple'}
+Unified expression  : ('Eats', 'Riya', 'Apple')
+Readable form       : Eats(Riya, Apple)

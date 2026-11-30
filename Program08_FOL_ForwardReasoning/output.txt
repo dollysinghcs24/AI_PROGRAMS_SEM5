@@ -1,0 +1,18 @@
+Enter facts one per line (blank line to finish):
+Human(Socrates)
+
+Enter rules as  Cond1(x) & Cond2(x) -> Conclusion(x)  (blank line to finish):
+Human(x) -> Mortal(x)
+
+Enter the query: Mortal(Socrates)
+
+Initial facts:
+    Human(Socrates)
+
+Round 1: applying rule  Human(x) -> Mortal(x)
+   substitution : x = Socrates
+   new fact     : Mortal(Socrates)
+
+No more new facts can be derived.
+Query: Mortal(Socrates)
+RESULT: TRUE - query successfully proved.

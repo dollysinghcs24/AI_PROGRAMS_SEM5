@@ -1,0 +1,22 @@
+Enter the leaf values: 3 5 2 9
+Enter the branching factor: 2
+Is the root a MAX node? (y/n): y
+
+Depth of the tree: 2
+
+MAX node  (alpha = -inf, beta = inf)
+    MIN node  (alpha = -inf, beta = inf)
+        leaf = 3
+      beta updated to 3
+        leaf = 5
+    MIN returns 3
+  alpha updated to 3
+    MIN node  (alpha = 3, beta = inf)
+        leaf = 2
+      beta updated to 2
+      alpha (3) >= beta (2): pruning remaining branch [9]
+    MIN returns 2
+MAX returns 3
+
+Optimal value at the root : 3
+Pruned leaves             : [9]  (count = 1)

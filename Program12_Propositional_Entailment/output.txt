@@ -1,0 +1,19 @@
+Enter facts (e.g. P) and rules (e.g. P -> Q or A & B -> C).
+Press Enter on a blank line to finish.
+TELL: P = True
+TELL: P -> Q
+TELL: Q -> R
+TELL: 
+
+Initial KB:
+  P = True
+  P -> Q
+  Q -> R
+
+Inferred facts:
+  Q = True   (from P -> Q, pass 1)
+  R = True   (from Q -> R, pass 1)
+
+Query: R
+Result: True
+Query is entailed by KB

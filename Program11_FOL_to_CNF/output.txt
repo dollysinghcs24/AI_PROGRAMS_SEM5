@@ -1,0 +1,24 @@
+
+Enter an FOL expression (blank line to stop): P -> (Q & R)
+Input FOL expression        : P -> (Q & R)
+Step 1  remove implications : !P | (Q & R)
+Step 2  move NOT inwards    : !P | (Q & R)
+Step 3  standardize vars    : !P | (Q & R)
+Step 4  Skolemization       : !P | (Q & R)
+Step 5  drop universals     : !P | (Q & R)
+Step 6  distribute OR/AND   : (!P | Q) & (!P | R)
+Step 7  final CNF           : (!P | Q) & (!P | R)
+        clauses             : ['!P | Q', '!P | R']
+
+Enter an FOL expression (blank line to stop): forall x (Human(x) -> exists y Loves(x, y))
+Input FOL expression        : forall x (Human(x) -> exists y Loves(x, y))
+Step 1  remove implications : forall x (!Human(x) | exists y Loves(x, y))
+Step 2  move NOT inwards    : forall x (!Human(x) | exists y Loves(x, y))
+Step 3  standardize vars    : forall x (!Human(x) | exists y Loves(x, y))
+Step 4  Skolemization       : forall x (!Human(x) | Loves(x, F1(x)))
+Step 5  drop universals     : !Human(x) | Loves(x, F1(x))
+Step 6  distribute OR/AND   : !Human(x) | Loves(x, F1(x))
+Step 7  final CNF           : (!Human(x) | Loves(x, F1(x)))
+        clauses             : ['!Human(x) | Loves(x, F1(x))']
+
+Enter an FOL expression (blank line to stop): 

@@ -1,0 +1,17 @@
+Enter the initial state (9 numbers, 0 = blank): 1 2 3 4 0 6 7 5 8
+
+Goal found by DFS after expanding 393 states.
+Moves (2): DOWN -> RIGHT
+
+Initial state:
+   1 2 3
+   4 _ 6
+   7 5 8
+  | DOWN
+   1 2 3
+   4 5 6
+   7 _ 8
+  | RIGHT
+   1 2 3
+   4 5 6
+   7 8 _

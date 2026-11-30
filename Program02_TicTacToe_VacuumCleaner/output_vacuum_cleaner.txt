@@ -1,0 +1,8 @@
+Enter the starting location (A/B): A
+Enter status of room A (Clean/Dirty): Dirty
+Enter status of room B (Clean/Dirty): Dirty
+
+Step 1: Location = A, Status = Dirty -> Action = Suck
+Step 2: Location = A, Status = Clean -> Action = Move Right
+Step 3: Location = B, Status = Dirty -> Action = Suck
+Step 4: Location = B, Status = Clean -> both rooms are clean, agent stops.

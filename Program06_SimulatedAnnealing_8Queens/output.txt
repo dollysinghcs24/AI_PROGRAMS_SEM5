@@ -1,0 +1,20 @@
+Maximum number of annealing runs: 5
+
+Run 1
+Initial state: [4, 5, 0, 7, 3, 0, 2, 1]   cost = 5
+  iteration  200   T =  133.9797   cost = 8
+  iteration  400   T =   17.9506   cost = 9
+  iteration  600   T =    2.4050   cost = 8
+  iteration  800   T =    0.3222   cost = 2
+Final state: [1, 6, 4, 7, 0, 3, 5, 2]   cost = 0   (after 852 iterations)
+
+Final board:
+   . . . . Q . . .
+   Q . . . . . . .
+   . . . . . . . Q
+   . . . . . Q . .
+   . . Q . . . . .
+   . . . . . . Q .
+   . Q . . . . . .
+   . . . Q . . . .
+Solution found!
